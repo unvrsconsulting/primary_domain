@@ -6,6 +6,7 @@ Plans start at $499 a month (auto-bot deployments), then $699 a month (n8n autom
 
 ## Services
 
+- [Custom Automations & Funnels](https://universeaiconsulting.com/services/custom-automations/): Lead generation funnels, lead qualification funnels, social media automation, content repurposing, n8n workflows and CRM integration.
 - [AI Virtual Receptionist](https://universeaiconsulting.com/services/ai-virtual-receptionist/): Answers every call in one or two rings, books appointments, and hands off to a real person when needed.
 - [Lead Follow-Up Automation](https://universeaiconsulting.com/services/lead-follow-up-automation/): Texts and emails new leads within seconds and keeps following up until they book or opt out.
 - [AI Virtual Teammate](https://universeaiconsulting.com/services/ai-virtual-teammate/): An AI that owns one recurring back-office role end to end.

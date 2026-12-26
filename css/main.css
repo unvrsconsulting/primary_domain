@@ -2626,3 +2626,19 @@ button{ font-family: inherit; }
   .flow *{ animation: none !important; }
   .flow-playhead{ left: 40%; }
 }
+
+/* ---------- Custom automations page ---------- */
+.funnel-viz{ list-style: none; margin: 24px 0; padding: 0; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.post-body .funnel-viz{ padding-left: 0; }
+.funnel-viz li{ width: var(--w); min-width: 240px; margin: 0; padding: 14px 16px; text-align: center; border-radius: 12px; border: 1px solid var(--border-hover); background: linear-gradient(90deg, rgba(139,124,255,.22), rgba(200,117,255,.18), rgba(79,227,255,.14)); }
+.funnel-viz li::before{ content: none; }
+.funnel-viz b{ display: block; color: var(--text); font-size: 15px; }
+.funnel-viz span{ display: block; color: var(--text-dim); font-size: 13px; }
+.post-body .flow{ margin: 24px 0; padding: 0; }
+.post-body .flow li{ margin: 0; }
+.post-body .flow li::before{ content: none; }
+.post-body .flow h3{ font-size: 16px; margin: 4px 0 6px; }
+.post-body .flow p{ font-size: 13px; margin: 0; }
+.post-body .flow-step{ padding: 14px; }
+.local-grid .custom-card{ grid-column: 1 / -1; }
+.flow-cta .btn{ margin: 6px; }
