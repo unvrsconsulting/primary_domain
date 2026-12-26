@@ -2,7 +2,7 @@
 
 > UNVRS is an AI automation studio in Raleigh, NC, run by founder Connor Bolin. We build AI receptionists, lead follow-up, review management, invoicing follow-up, chatbots, and virtual teammates for small businesses across the Triangle (Raleigh, Cary, Durham, Chapel Hill, Apex, Morrisville, Wake Forest, Garner, Holly Springs, Knightdale, and Fuquay-Varina).
 
-Plans start at $199 a month for a Virtual Receptionist, $499 a month adds Lead Follow-Up Automation and Review & Reputation Management, and the complete system starts at $799 a month. Final pricing depends on call volume and business needs. Every plan can be live in under two weeks. Our systems handle scheduling, reminders, follow-up, and administrative communication only; clinical, diagnostic, technical, and licensed-work decisions always stay with the client's own team.
+Plans start at $499 a month (auto-bot deployments), then $699 a month (n8n automations and flows for existing systems and tools) and $899 a month (custom automations, lead funnel building, and more). UNVRS also builds custom solutions, such as a workflow that cuts a long video into short clips and distributes them across social media. Final pricing depends on business needs. Every plan can be live in under two weeks. Our systems handle scheduling, reminders, follow-up, and administrative communication only; clinical, diagnostic, technical, and licensed-work decisions always stay with the client's own team.
 
 ## Services
 
