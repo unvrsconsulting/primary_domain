@@ -2575,7 +2575,7 @@ button{ font-family: inherit; }
 .flow-step h3{ font-size: 18px; margin: 4px 0 6px; }
 .flow-step p{ font-size: 13.5px; color: var(--text-dim); line-height: 1.55; margin: 0; }
 .flow-num{ font-size: 12px; color: var(--cyan); letter-spacing: .08em; }
-.flow-visual{ height: 130px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+.flow-visual{ height: 176px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
 .flow-link{ flex: 0 0 28px; align-self: center; height: 2px; background: repeating-linear-gradient(90deg, var(--violet) 0 6px, transparent 6px 12px); background-size: 12px 100%; animation: flowDash .8s linear infinite; }
 @keyframes flowDash{ to{ background-position: 12px 0; } }
 
@@ -2628,12 +2628,6 @@ button{ font-family: inherit; }
 }
 
 /* ---------- Custom automations page ---------- */
-.funnel-viz{ list-style: none; margin: 24px 0; padding: 0; display: flex; flex-direction: column; align-items: center; gap: 8px; }
-.post-body .funnel-viz{ padding-left: 0; }
-.funnel-viz li{ width: var(--w); min-width: 240px; margin: 0; padding: 14px 16px; text-align: center; border-radius: 12px; border: 1px solid var(--border-hover); background: linear-gradient(90deg, rgba(139,124,255,.22), rgba(200,117,255,.18), rgba(79,227,255,.14)); }
-.funnel-viz li::before{ content: none; }
-.funnel-viz b{ display: block; color: var(--text); font-size: 15px; }
-.funnel-viz span{ display: block; color: var(--text-dim); font-size: 13px; }
 .post-body .flow{ margin: 24px 0; padding: 0; }
 .post-body .flow li{ margin: 0; }
 .post-body .flow li::before{ content: none; }
@@ -2642,3 +2636,43 @@ button{ font-family: inherit; }
 .post-body .flow-step{ padding: 14px; }
 .local-grid .custom-card{ grid-column: 1 / -1; }
 .flow-cta .btn{ margin: 6px; }
+
+.flow-records{ width: 100%; max-width: 180px; display: flex; flex-direction: column; gap: 7px; }
+.flow-records span{ display: grid; grid-template-columns: 18px 1fr 28px; align-items: center; gap: 8px; padding: 5px 7px; border-radius: 8px; border: 1px solid var(--border); animation: flowPop 4s var(--ease) infinite both; }
+.flow-records span:nth-child(2){ animation-delay: .25s; }
+.flow-records span:nth-child(3){ animation-delay: .5s; }
+.flow-records span:nth-child(4){ animation-delay: .75s; }
+.flow-records b, .flow-lead b{ width: 18px; height: 18px; border-radius: 50%; background: var(--grad); }
+.flow-records i, .flow-records em, .flow-lead i{ display: block; height: 4px; border-radius: 3px; background: rgba(255,255,255,.5); }
+.flow-records em{ background: var(--cyan); }
+.flow-seq, .flow-route{ display: flex; flex-direction: column; gap: 6px; width: 100%; max-width: 180px; }
+.flow-seq .flow-social, .flow-route .flow-social{ display: flex; justify-content: space-between; gap: 8px; border-radius: 8px; padding: 4px 9px; white-space: nowrap; }
+.flow-social small{ color: var(--cyan); font-size: 10.5px; }
+.flow-route{ gap: 10px; }
+.flow-reply{ display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.flow-bubble{ font-size: 12px; line-height: 1.4; max-width: 150px; padding: 10px 12px; border-radius: 14px 14px 14px 4px; background: rgba(139,124,255,.28); color: var(--text); animation: flowPop 4s var(--ease) infinite both; }
+.flow-reply .flow-social{ animation-delay: .8s; }
+.flow-lead{ display: flex; align-items: center; gap: 12px; padding: 18px; border-radius: 12px; border: 1px solid var(--border-hover); animation: flowPop 4s var(--ease) infinite both; }
+.flow-lead b{ width: 34px; height: 34px; }
+.flow-lead span{ display: flex; flex-direction: column; gap: 8px; }
+.flow-lead i{ width: 80px; }
+.flow-lead i + i{ width: 52px; }
+.flow-checks{ display: flex; flex-direction: column; gap: 8px; font-size: 12.5px; color: var(--text-dim); white-space: nowrap; }
+.flow-checks span{ display: flex; align-items: center; gap: 8px; }
+.flow-checks b{ width: 17px; height: 17px; border-radius: 50%; display: grid; place-items: center; font-size: 11px; background: rgba(79,227,255,.18); color: var(--cyan); animation: flowPop 4s var(--ease) infinite both; }
+.flow-checks span:nth-child(2) b{ animation-delay: .35s; }
+.flow-checks span:nth-child(3) b{ animation-delay: .7s; }
+.flow-checks span:nth-child(4) b{ animation-delay: 1.05s; }
+.flow-score{ position: relative; width: 108px; height: 108px; }
+.flow-score svg{ width: 100%; height: 100%; transform: rotate(-90deg); }
+.flow-score circle{ fill: none; stroke: rgba(255,255,255,.1); stroke-width: 9; }
+.flow-score .flow-arc{ stroke: url(#scoreGrad); stroke-linecap: round; stroke-dasharray: 100; stroke-dashoffset: 13; animation: flowFill 4s var(--ease) infinite; }
+@keyframes flowFill{ 0%{ stroke-dashoffset: 100; } 45%, 100%{ stroke-dashoffset: 13; } }
+.flow-score strong{ position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 28px; line-height: 1; color: var(--text); }
+.flow-score small{ font-size: 10px; font-weight: 400; color: var(--text-faint); margin-top: 3px; }
+.post-body .flow-clips{ gap: 5px; }
+.post-body .flow-clip{ width: 44px; }
+.post-body .flow-clip .flow-play{ left: 17px; }
+.post-body .flow li.flow-link{ padding: 0; }
+.post-body .flow-socials{ gap: 4px; }
+.post-body .flow-lead{ padding: 16px 12px; }
