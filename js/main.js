@@ -474,7 +474,7 @@
       tools: [{ name: 'n8n' }, { name: 'OpenAI' }]
     },
     'lead-router': {
-      category: 'Local Business Ops', stack: 'n8n / Twilio',
+      category: 'Small Business Ops', stack: 'n8n / Twilio',
       title: 'Unified Lead Intake & Booking Router',
       problem: 'An HVAC company was pulling in leads from four different places (phone calls, a website form, Google Local Services Ads, and Facebook), each landing in a different inbox or spreadsheet. Leads sat unanswered for hours, and some were never followed up at all.',
       built: 'A single n8n workflow ingests all four sources through webhooks, normalizes and dedupes each contact against the CRM, and enriches it with prior job history. Routine requests from known customers get booked directly onto the calendar; anything ambiguous or high-value triggers an instant SMS to the on-call tech with the customer’s full context already attached.',
@@ -523,7 +523,7 @@
           <div class="pm-alert-card accent">
             <div class="pm-alert-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 3a5 5 0 0 0-5 5v3.5c0 .9-.36 1.77-1 2.4L4.5 15.4c-.6.6-.18 1.6.67 1.6h13.66c.85 0 1.27-1 .67-1.6l-1.5-1.5a3.4 3.4 0 0 1-1-2.4V8a5 5 0 0 0-5-5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.5 19a2.5 2.5 0 0 0 5 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
             <div class="pm-alert-body">
-              <div class="pm-alert-title">New Hot Lead: 414 Aiden Ct, Cary NC</div>
+              <div class="pm-alert-title">New Hot Lead: 414 Aiden Ct,</div>
               <p>Texted straight to the owner’s phone within minutes of the score clearing 80. No dashboard, no daily digest, just a name and number to call.</p>
             </div>
           </div>
@@ -687,11 +687,11 @@
       learnMoreHref: '/services/ai-virtual-receptionist/',
       title: 'Hear It Handle a Real Call',
       intro: 'This is an unscripted, real customer call: answered, understood, and handled end-to-end by the AI receptionist. No hold music, no missed call, no "let me transfer you."',
-      summary: 'Connor called to book an ongoing weekly house cleaning service for his 3-bedroom, 2-bathroom home in Cary, North Carolina. He requested general cleaning on Wednesday mornings at 8 AM and provided his contact information. The team will follow up with pricing and scheduling details.',
+      summary: 'Connor called to book an ongoing weekly house cleaning service for his 3-bedroom, 2-bathroom home across town. He requested general cleaning on Wednesday mornings at 8 AM and provided his contact information. The team will follow up with pricing and scheduling details.',
       summaryFields: [
         ['Customer', 'Connor'],
         ['Service', 'Weekly House Cleaning'],
-        ['Property', '3 bed / 2 bath, Cary, NC'],
+        ['Property', '3 bed / 2 bath'],
         ['Requested Time', 'Wednesdays, 8:00 AM'],
         ['Phone', '630-485-1419'],
         ['Email', 'test@gmail.com']
@@ -759,8 +759,8 @@
       fields: [
         ['Name', 'Connor Bolin'],
         ['Email', 'connor@example.com'],
-        ['Phone', '(919) 555-0148'],
-        ['Address', '412 Maple St, Cary, NC'],
+        ['Phone', '(555) 555-0148'],
+        ['Address', '412 Maple St'],
         ['Contract Value', '$2,400 / yr'],
         ['Start Date', 'August 11, 2026']
       ],
@@ -792,7 +792,7 @@
       intro: 'Speed is the whole game. Watch a new lead go from form submission to a personal reply, automatically.',
       form: [
         ['Name', 'Sarah Combs'],
-        ['Phone', '(919) 555-0199'],
+        ['Phone', '(555) 555-0199'],
         ['Interested In', 'Kitchen remodel quote']
       ],
       render(){
