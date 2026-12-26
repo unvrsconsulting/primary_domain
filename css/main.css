@@ -2676,3 +2676,8 @@ button{ font-family: inherit; }
 .post-body .flow li.flow-link{ padding: 0; }
 .post-body .flow-socials{ gap: 4px; }
 .post-body .flow-lead{ padding: 16px 12px; }
+.flow-block + .flow-block{ margin-top: 56px; }
+.flow-title{ font-size: 22px; margin-bottom: 20px; }
+.flow-step h4{ font-size: 18px; margin: 4px 0 6px; }
+.flow-note{ font-size: 13px; color: var(--text-faint); margin-top: 12px; }
+@media (max-width: 900px){ .flow-title, .flow-note{ text-align: center; } }
